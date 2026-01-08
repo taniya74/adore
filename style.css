@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#ui {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+.love_word {
+  position: absolute;
+  color: #ea80b0;
+  font-size: 1.2rem;
+  white-space: nowrap;
+  text-shadow: 0 0 10px #fff;
+  letter-spacing: 2px;
+  animation: move 8s linear infinite;
+}
+
+@keyframes move {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
